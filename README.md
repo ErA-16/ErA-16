@@ -24,9 +24,9 @@
 
 ### 📊 GitHub Stats
 
-![Taiwo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ErA-16&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ErA-16&layout=compact&theme=tokyonight)
+![Taiwo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ErA-16&show_icons=true&theme=tokyonight&count_private=true)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ErA-16&layout=compact&theme=tokyonight)
 ---
 
 ### 📫 Reach Me
