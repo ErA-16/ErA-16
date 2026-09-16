@@ -18,7 +18,7 @@
 
 ### 🛠️ Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=python,fastapi,sqlite,git,github,vscode)
+![Skills](https://skillicons.dev/icons?i=python,fastapi,sqlite,git,github,vscode,c#)
 
 ---
 
