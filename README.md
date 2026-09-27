@@ -1,55 +1,81 @@
-Taiwo Oni
+Hey, I'm Taiwo 👋
 
-Backend Developer | C# / .NET
+I'm a software engineer. I love building systems, solving problems, and figuring out how things work.
 
-I build backend applications and APIs, mainly with C#/.NET and Python.
+I'm especially drawn to backend engineering — the logic, APIs, architecture, and systems that keep software running. I'm currently going deeper into C#/.NET, system design, and scalability, with the goal of building software that can grow beyond the small scale.
 
-Currently focused on improving my software engineering skills through building real applications, working with databases, APIs, authentication, business logic, testing, and application architecture.
+🌱 Currently learning System Design & Scalable Architecture
 
-Tech Stack
+👯 Open to internships, jobs, collaborations, open source, and building products
 
-"C#" (https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-".NET" (https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-"ASP.NET Core" (https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-"SQL Server" (https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-"React" (https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-"Docker" (https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+📫 Onitaiwo1616@gmail.com
 
-What I'm Working On
+♟️ "Chess.com" (https://www.chess.com/member/era_agg)
 
-- C# and ASP.NET Core
-- Backend architecture and API design
-- Databases and Entity Framework Core
-- Authentication and authorization
-- Automated testing
-- Building and deploying applications
+⚡ I genuinely enjoy the process of building — thinking about an idea, figuring out how it should work, writing it, breaking things, fixing them, and eventually watching it come together.
 
-I also have experience with Python, FastAPI, data analysis, and machine learning.
+---
 
-Featured Project
+🛠️ Tools & Technologies
 
-"Enterprise Expense Control Platform" (https://github.com/ErA-16/Enterprise-Expense-Control-Platform)
+Languages
 
-A full-stack application built with ASP.NET Core, PostgreSQL, Entity Framework Core, and React, focused on managing an organization's expense workflow.
+"C#" (https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-"Live Demo" (https://expense-control-frontend-aedl.onrender.com)
+Backend
 
-GitHub Stats
+".NET" (https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+"ASP.NET Core" (https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-"Taiwo's GitHub Stats" (https://github-readme-stats.vercel.app/api?username=ErA-16&show_icons=true&theme=tokyonight&count_private=true)
+Data & Machine Learning
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=ErA-16&layout=compact&theme=tokyonight)
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+"SQL Server" (https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+"Scikit Learn" (https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-Outside Code
+Tools
 
-♟️ Chess — "Chess.com Profile" (https://www.chess.com/member/era_agg)
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-Contact
+---
+
+🚀 Things I've Built
+
+💼 Enterprise Expense Control Platform
+
+A business operations and expense management platform built around real-world expense workflows, approvals, finance processing, and backend business logic.
+
+C# · .NET · ASP.NET Core · Entity Framework Core · PostgreSQL
+
+"View Project →" (https://github.com/ErA-16/Enterprise-Expense-Control-Platform)
+
+📊 Customer Purchase Analytics API
+
+A FastAPI backend for managing customers and purchases while providing useful spending and customer analytics.
+
+Python · FastAPI · PostgreSQL
+
+"View Project →" (https://github.com/ErA-16/customer-purchase-analytics)
+
+---
+
+📊 GitHub Stats
+
+"Taiwo's GitHub stats" (https://github-readme-stats.vercel.app/api?username=ErA-16&show_icons=true&hide_border=true&count_private=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=ErA-16&layout=compact&hide_border=true)
+
+---
+
+🌐 Find Me
+
+""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://www.instagram.com/era_agg/)
+
+""Chess.com" (https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chess.com&logoColor=white)" (https://www.chess.com/member/era_agg)
 
 ""Email" (https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:Onitaiwo1616@gmail.com)
-
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ErA-16)
