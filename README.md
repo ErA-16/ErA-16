@@ -49,7 +49,7 @@ A wallet and payments API built around not losing money. Every movement is doubl
 
 ## Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | Languages | C#, Python, TypeScript, JavaScript, SQL |
 | Backend | ASP.NET Core, EF Core, FastAPI |
