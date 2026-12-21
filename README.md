@@ -16,6 +16,8 @@ Mathematics student in Lagos, going deeper into system design and distributed sy
 
 ## Selected work
 
+A snapshot of recent work, not a fixed greatest-hits list. The full list lives on [GitHub](https://github.com/ErA-16?tab=repositories).
+
 ### Pulse — hospital sample dispatch
 Time-critical blood and lab samples need a deadline, a temperature range, and a chain of custody. Pulse models all three: one winning rider per offer, idempotent order creation, tenant isolation, and an append-only audit trail. The API was built before the UI, because the API is the part that has to survive a bad day.
 
@@ -37,26 +39,11 @@ A wallet and payments API built around not losing money. Every movement is doubl
 
 [Live](https://apexpay-8ty.pages.dev) · [Code](https://github.com/ErA-16/ApexPay)
 
-### Enterprise Expense Control Platform
-A multi-stage expense workflow: employee submission, manager review, finance processing, payment, and a full audit history. Role-based access, background reminder jobs, and AI used as a supporting feature rather than the product.
+**Also built**
 
-`ASP.NET Core` `EF Core` `PostgreSQL` `SignalR` `React`
-
-[Live](https://expense-control-frontend-aedl.onrender.com) · [Code](https://github.com/ErA-16/Enterprise-Expense-Control-Platform)
-
-### SyncWatch — watch together, actually in sync
-Two browsers, two video elements, no shared clock. The server is the only source of truth: every play, pause, and seek is a versioned request the server decides and broadcasts. The interesting problem was never the video player.
-
-`ASP.NET Core 10` `SignalR` `PostgreSQL` `Cloudflare R2`
-
-[Live](https://syncwatch-0bmz.onrender.com) · [Code](https://github.com/ErA-16/SyncWatch)
-
-### OnPoint — desktop and web on one backend
-A Python desktop app and a Next.js web app sharing the same Supabase accounts and data. Built to understand what changes when the same product has to work in two very different clients.
-
-`Python` `Next.js` `Supabase` `PostgreSQL`
-
-[Live](https://onpoint-web-navy.vercel.app) · [Code](https://github.com/ErA-16/onpoint-web)
+- **Enterprise Expense Control Platform** — multi-stage expense approval, finance processing, payment, and audit history with role-based access. `ASP.NET Core` `EF Core` `SignalR` · [Live](https://expense-control-frontend-aedl.onrender.com) · [Code](https://github.com/ErA-16/Enterprise-Expense-Control-Platform)
+- **SyncWatch** — server-authoritative video sync over SignalR, so two browsers never disagree about where the movie is. `ASP.NET Core` `SignalR` `Cloudflare R2` · [Live](https://syncwatch-0bmz.onrender.com) · [Code](https://github.com/ErA-16/SyncWatch)
+- **OnPoint** — a Python/PySide6 desktop app and a Next.js web app sharing one Supabase backend. `Python` `Next.js` `Supabase` · [Live](https://onpoint-web-navy.vercel.app) · [Code](https://github.com/ErA-16/onpoint-web)
 
 ---
 
