@@ -6,11 +6,11 @@ I build the parts of an application that are easy to get wrong and hard to fake:
 
 I started in Python and machine learning. That is where I learned to measure instead of assume — but the systems I build now are backend systems. The ML work is the foundation, not the headline.
 
-Mathematics student in Lagos, going deeper into system design and distributed systems.
+Mathematics student at Lagos State University (2024–2028), going deeper into system design and distributed systems.
 
 **Open to backend roles, internships, and freelance work.**
 
-[LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy) · [Email](mailto:Onitaiwo1616@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy) · [Email](mailto:onitaiwo160105@gmail.com)
 
 ---
 
@@ -49,7 +49,7 @@ A wallet and payments API built around not losing money. Every movement is doubl
 
 ## Stack
 
-| Area | Tools |
+| | |
 |---|---|
 | Languages | C#, Python, TypeScript, JavaScript, SQL |
 | Backend | ASP.NET Core, EF Core, FastAPI |
@@ -79,7 +79,7 @@ I keep that work public because it is part of how I got here. It is not the work
 
 ## Contact
 
-[Email](mailto:Onitaiwo1616@gmail.com) · [LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy)
+[Email](mailto:onitaiwo160105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy)
 
 Open to backend roles, internships, and freelance work. Based in Lagos.
 
