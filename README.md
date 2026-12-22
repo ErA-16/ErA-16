@@ -10,7 +10,7 @@ Mathematics student at Lagos State University (2024–2028), going deeper into s
 
 **Open to backend roles, internships, and freelance work.**
 
-[LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy) · [Email](mailto:onitaiwo160105@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy) · [onitaiwo160105@gmail.com](mailto:onitaiwo160105@gmail.com)
 
 ---
 
@@ -79,7 +79,7 @@ I keep that work public because it is part of how I got here. It is not the work
 
 ## Contact
 
-[Email](mailto:onitaiwo160105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy)
+[onitaiwo160105@gmail.com](mailto:onitaiwo160105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/taiwo-oni-80b24844b) · [X](https://x.com/era_ggy)
 
 Open to backend roles, internships, and freelance work. Based in Lagos.
 
