@@ -26,7 +26,7 @@ Time-critical blood and lab samples need a deadline, a temperature range, and a 
 [Live](https://pulse-web-eza.pages.dev/) · [Code](https://github.com/ErA-16/Pulse)
 
 ### EventTicketing — ticketing that cannot oversell
-Stock is calculated, not stored, so the last ticket can't be sold twice. Reserving locks and counts in one transaction, payments are idempotent, holds expire on their own, and check-in is a single conditional update. In a load test, 20 buyers going for one ticket produced exactly one success.
+Stock is calculated, not stored, so the last ticket can't be sold twice. Reserving locks and counts in one transaction, payments are idempotent, holds expire on their own, and check-in is a single conditional update. In a k6 load test, 200 buyers going for one ticket produced exactly one success.
 
 `ASP.NET Core 10` `PostgreSQL` `Redis` `React 19` `k6`
 
